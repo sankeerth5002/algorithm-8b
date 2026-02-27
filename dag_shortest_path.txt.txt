@@ -1,0 +1,9 @@
+Vertex  Shortest Distance from A
+-----------------------------------
+A       0
+B       9
+C       4
+D       6
+E       12
+
+Results saved to dag_shortest_path.txt
